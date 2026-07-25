@@ -1,3 +1,8 @@
 body{
     background-color: #eeeeee;
 }
+.deco{
+    color: black;
+    background-color: rgba(198, 193, 193, 0.9);
+
+}
