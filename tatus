@@ -1,0 +1,20 @@
+[1mdiff --git a/index.html b/index.html[m
+[1mindex f285ef7..4be5b75 100644[m
+[1m--- a/index.html[m
+[1m+++ b/index.html[m
+[36m@@ -3,13 +3,13 @@[m
+     <head>[m
+         <meta charset="UTF-8">[m
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">[m
+[31m-        <title>2500時間への道</title>[m
+[32m+[m[32m        <title>2500</title>[m
+ [m
+         <link rel="stylesheet" href="style.css">[m
+ [m
+     </head>[m
+     <body>[m
+[31m-        <h1>2500への道</h1>[m
+[32m+[m[32m        <h1>2500</h1>[m
+ [m
+         <p id="time">現在 0分</p>[m
+         [m
